@@ -14,7 +14,7 @@ Top to bottom the page is: title and intro with the newsletter panel beside it �
 
 ## Adding or editing an entry
 
-Copy an existing object in `ENTRIES` and fill it in. Every field is required except `importance` and `preprint`:
+Copy an existing object in `ENTRIES` and fill it in. Every field is required except `importance`, `preprint` and `authorsNote`:
 
 | Field | What it holds |
 | --- | --- |
@@ -22,6 +22,9 @@ Copy an existing object in `ENTRIES` and fill it in. Every field is required exc
 | `title` | Paper title, plain text. |
 | `url` | Where the paper lives. Drives the entry's "Read paper ⟶" link, which opens in a new tab. |
 | `faculty` | Penn faculty lead, exactly as it should read. Co-leads are joined with ` & ` or ` and `; the faculty filter splits them, so each name must be spelled the same way across entries. |
+| `authors` | The paper's full byline, in order, exactly as printed on the paper. Shown under the title. |
+| `pennAuthors` | The names from `authors` whose affiliation on the paper is Penn (plus the faculty lead). These stay visible on long bylines. Spell each exactly as in `authors`. |
+| `authorsNote` | Optional. Short text shown after the byline in brackets, for example when Penn authors sit inside a named collective. |
 | `date` | Display date, `M/D/YYYY`. |
 | `year` | Integer. Drives the year filter and the default sort. |
 | `themes` | Array of one or more theme names. **Must** match a key in `THEME_COLORS`, or the tag falls back to grey. |
@@ -36,6 +39,16 @@ Copy an existing object in `ENTRIES` and fill it in. Every field is required exc
 Adding a new theme means adding it to **both** `THEME_COLORS` and `THEME_ORDER` — the first gives it colours, the second puts it in the filter and the charts. A theme's `bg`, `border` and `text` are its tint, solid and text colours from the accent palette: the tag is the tint with a 1px solid border and dark text, and the solid is also the dot beside the theme in both charts.
 
 Updating the newsletter panel: it lists the two most recent issues. Add the new one at the top of `.newsletter__list` and drop the oldest.
+
+### Author line
+
+Each entry shows its authors on one line under the title, in deep indigo (`--c-acc-1-text`). The rule, in `authorsHtml()`:
+
+- Bylines of up to 5 names (`AUTHORS_ALL`) show every name.
+- Longer bylines show the first 5 names (`AUTHORS_SHOWN`) plus any other name in `pennAuthors`, in byline order. The Penn faculty lead is not repeated, since it has its own column. A "…" marks a skipped stretch, and the rest fold into "+ N more", which expands the full list in place without opening the entry.
+- The search box also matches author names.
+
+"Penn" means Penn is the affiliation printed on the paper. When adding an entry, copy the byline from the paper and list its Penn names in `pennAuthors`.
 
 ## What changed from the old page
 

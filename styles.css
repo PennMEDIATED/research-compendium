@@ -323,6 +323,20 @@ button { font: inherit; color: inherit; }
   color: var(--c-gray-dark); background: var(--c-light-bg); border: 1px solid var(--c-border);
   padding: var(--space-025) var(--space-100); vertical-align: middle; border-radius: var(--radius-control);
 }
+/* Author line under the title: deep indigo (--c-acc-1-text, the Overview
+   card's text colour) so it reads as part of the brand without competing with
+   the title. "+ N more" is a control, so it takes the clickable --c-red-dark. */
+.entry__authors {
+  font-family: var(--f-sans); font-size: var(--fs-small); font-weight: 500;
+  line-height: var(--lh-body); color: var(--c-acc-1-text);
+  margin: calc(-1 * var(--space-050)) 0 var(--space-100);
+}
+.entry__authors-note { font-weight: 400; }
+.entry__authors-more {
+  font: inherit; font-weight: 500; color: var(--c-red-dark); background: none;
+  border: 0; padding: 0; cursor: pointer; white-space: nowrap; transition: opacity 0.15s;
+}
+.entry__authors-more:hover { opacity: 0.7; }
 .entry__meta { font-size: var(--fs-small); }
 /* No orange "Key takeaway" label on each entry: the column header names it, and
    under 1100px it gets the same gray cell label as faculty and date. The
