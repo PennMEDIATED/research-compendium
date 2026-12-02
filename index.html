@@ -1719,7 +1719,8 @@ function renderList(rows, animate = true) {
     return `<article class="entry${open ? ' is-open' : ''}" data-entry="${esc(e.id)}">
       <div class="entry__top">
         <div class="entry__title-col">
-          <h2 class="entry__title">${e.isNew ? '<span class="badge-new">New</span>' : ''}${e.preprint ? '<span class="badge-preprint" title="Not yet published in a peer-reviewed journal or proceedings">Preprint</span>' : ''}<span class="entry__title-text">${esc(e.title)}</span></h2>
+          ${(e.isNew || e.preprint) ? `<div class="entry__badges">${e.isNew ? '<span class="badge-new">New</span>' : ''}${e.preprint ? '<span class="badge-preprint" title="Not yet published in a peer-reviewed journal or proceedings">Preprint</span>' : ''}</div>` : ''}
+          <h2 class="entry__title"><span class="entry__title-text">${esc(e.title)}</span></h2>
           ${authorsHtml(e)}
         </div>
         <div class="entry__faculty entry__meta"><span class="cell-label">Penn faculty lead</span>${facultyHtml(e)}</div>

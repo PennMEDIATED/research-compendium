@@ -298,10 +298,10 @@ button { font: inherit; color: inherit; }
 .entry__top, .entry__top *, .entry__footer, .entry__footer * { min-width: 0; }
 
 .entry__title { font-family: var(--f-serif); font-size: var(--fs-body); font-weight: 600; line-height: var(--lh-title); margin-bottom: var(--space-100); }
-/* The "New" badge sits in its own column; the title wraps beside it, never under it. */
-.entry__title { display: flex; align-items: baseline; gap: var(--space-100); }
-.entry__title .badge-new, .entry__title .badge-preprint { flex: none; margin-right: 0; }
-.entry__title-text { flex: 1 1 auto; }
+/* "New" / "Preprint" badges sit on their own row above the title, so the
+   title and the author line below it share one left edge. */
+.entry__badges { display: flex; flex-wrap: wrap; gap: var(--space-075); margin-bottom: var(--space-075); }
+.entry__badges .badge-new, .entry__badges .badge-preprint { margin-right: 0; }
 /* Category 5 — a heading that is itself a link. */
 .entry__title a { color: var(--c-dark); transition: color 0.15s; }
 .entry__title a:hover { color: var(--c-red-dark); }
