@@ -14,7 +14,7 @@ Top to bottom the page is: title and intro with the newsletter panel beside it �
 
 ## Adding or editing an entry
 
-Copy an existing object in `ENTRIES` and fill it in. Every field is required except `importance`:
+Copy an existing object in `ENTRIES` and fill it in. Every field is required except `importance` and `preprint`:
 
 | Field | What it holds |
 | --- | --- |
@@ -27,6 +27,7 @@ Copy an existing object in `ENTRIES` and fill it in. Every field is required exc
 | `themes` | Array of one or more theme names. **Must** match a key in `THEME_COLORS`, or the tag falls back to grey. |
 | `takeaway` | One sentence, plain text. Shown collapsed. |
 | `isNew` | `true` puts the "New" badge on the title. Remember to clear it on older entries. |
+| `preprint` | Optional. `true` puts a grey "Preprint" badge on the title and makes the link read "Read preprint ⟶". Use it when `url` points to a preprint or working paper (arXiv, OSF/PsyArXiv/SocArXiv, SSRN, NBER, Research Square). When the paper is formally published, swap `url` for the published version and delete this line. |
 | `overview` | Trusted HTML — the long summary. |
 | `importance` | Trusted HTML — the "Why is this important?" panel. Omit to hide the heading. |
 

@@ -99,6 +99,7 @@ const ENTRIES = [
     ],
     "takeaway": "AI assistance in online research submissions is very rare and has not increased in three years.",
     "isNew": true,
+    "preprint": true,
     "overview": "<p>The prevalence of AI assistance in online crowdsourced research is very low. The paper finds that AI assistance appeared in only 1% of the more than 700,000 submissions analyzed. The researchers found no detectable increase over more than three years (December 2022 to February 2026), despite the growing popularity of AI writing tools. While previous research relied on self-reports or “error-prone detection tools,” this study is the first to directly observe AI assistance. The authors linked ChatGPT histories donated by 408 Prolific workers to their Prolific submission records, and further ran a survey of 2,500 workers. AI assistance was equally common among questions that required writing a text and bounded formats, such as choices, ratings, or exact answers. Similarly, there was no change in use between questions that required knowledge or those inquiring about personal preferences.</p>\n<p>Because the top 5% of workers accounted for 64.1% of affected submissions, the authors argue that “removing a small number of workers would remove most assistance, provided those workers can be identified in advance.” Despite the low number of responses containing AI-generated content, the study exposed certain vulnerabilities in how research platforms monitor AI usage. AI-assisted submissions were approved and paid 99.6% of the time.</p>\n<p>Key findings:</p>\n<ol class=\"findings-list\">\n  <li><strong>AI assistance appeared in only 1% of submissions:</strong> Respondents consult AI on particular responses rather than throughout the questionnaire.</li>\n  <li><strong>AI assistance is concentrated among a small share of respondents:</strong> 5% of respondents accounted for almost two-thirds of affected submissions.</li>\n  <li><strong>Respondents are paid for AI-assisted submissions:</strong> Virtually all AI-assisted submissions got approved for payment, even when instructions explicitly prohibited AI use.</li>\n</ol>",
     "importance": "<p>There is growing concern among academics that data collected from online research could be contaminated by respondents using AI-generated answers. The paper challenges prevailing assumptions about growing AI use in online research submissions and shows that AI is not yet an existential threat for these data collection tools. This reinforces the perception of the quality of data collected through online research responses.</p>"
   },
@@ -162,6 +163,7 @@ const ENTRIES = [
     ],
     "takeaway": "Google’s introduction of AI in search has reduced traffic to publishers while degrading the user experience and trust in information.",
     "isNew": false,
+    "preprint": true,
     "overview": "<p>This paper examines the effect of Google’s introduction of AI Overviews and AI Mode on user behavior and site visits for publishers on the platform. The authors conducted a preregistered field experiment with 1,100 U.S. participants who used Google Search in their everyday browsing for ten days. A browser extension randomly assigned each participant to one of three conditions—AI Overviews hidden, ordinary Google Search, or all searches redirected to AI Mode—and captured both real browsing behavior and post-experiment perceptions. Key findings include:<\/p>\n<ol class=\"findings-list\">\n  <li><strong>AI search garners less trust.<\/strong> Participants using AI mode reported significantly less trust in information on Google, along with lower levels of perceived usefulness, satisfaction and agency. Those using AI mode were also more likely to search for information through a competitor like Bing.<\/li>\n  <li><strong>AI Mode substantially reduced engagement with the broader web.<\/strong> Participants assigned to AI Mode clicked through to external sites 18.8 percentage points less often and ran approximately one fewer search session per day. Participants using AI search also clicked through to external sites less often, including news sites (by 12.5 percentage points), Reddit (21.2), and Wikipedia (9.9). Notably, these users spent more time inside the AI chat window.<\/li>\n  <li><strong>AI search did not improve user experience.<\/strong> Relative to ordinary Google Search, AI Mode reduced trust in information found on Google and significantly lowered perceived usefulness, satisfaction, agency, and personalization. It also pushed more users toward competing search engines such as Bing. In open-ended responses, negative reactions outnumbered positive ones, with participants describing a loss of control regarding AI use, difficulty reaching specific websites they wanted, and fewer and less diverse sources.<\/li>\n<\/ol>",
     "importance": "<p>This paper provides evidence to show how Google’s introduction of AI Overviews reduces traffic for third-party publishers and that the conversational AI mode worsens user experience. As Google and other search engines experiment with AI responses, this paper shows that users are not broadly accepting of these changes, with some reporting less control and trust in AI mediated information on Google.<\/p>"
   },
@@ -178,15 +180,16 @@ const ENTRIES = [
     ],
     "takeaway": "TikTok data is hard to collect, and the three most common tools produce substantially different datasets, which raises questions about research findings and reproducibility.",
     "isNew": false,
+    "preprint": true,
     "overview": "<p>We know little about the quality of the data collected on TikTok. This paper shows how research findings on this platform “risk reflecting biases from methodological choices rather than accurately representing the phenomena under study.” The three most common tools to collect TikTok data report different amounts of data even if they are given the same instructions. These tools are the app’s API, Pyktok (an open-source Python package), and Apify (a commercial platform). For example, Pyktok returned the most videos from user accounts, TikTok’s Research API returned far more videos for hashtags and keywords, and Apify returned the most related videos.</p>\n<p>The experiments for this paper show “massive divergences among collection strategies rather than direct evidence of bias in any single source.” For this reason, the authors recommend reconsidering previously published research using TikTok data; and further guidance on how to best research the platform.</p>\n<p>Key findings:</p>\n<ol class=\"findings-list\">\n  <li><strong>Tools produce different datasets:</strong> For example, they only capture 0-40% of the same comments for any given video.</li>\n  <li><strong>Some tools do better than others in specific areas:</strong> Pyktok collected the most videos and comments, Apify returned more related videos, and TikTok’s API produced the most results for hashtags and keywords.</li>\n  <li><strong>Researchers should be clear in their objectives:</strong> Those interested in high-visibility content should choose Apify, whereas TikTok’s API returns a greater dataset that includes videos with less engagement.</li>\n  <li><strong>Researchers should be transparent about their methodology:</strong> documenting not only the collection tool but also the interface, query type, date range, quotas, and other details would improve reproducibility and interpretability of findings.</li>\n</ol>",
     "importance": "<p>TikTok is a notoriously hard-to-research and opaque social media platform. Still, it is the fourth most popular social media application in the U.S. and reportedly has over a billion monthly active users worldwide. Researchers should be aware that, no matter what tool they use, they rarely get the full picture of what they intend to study. Research papers should clearly state these limitations in their methodology section and findings.</p>"
   },
   {
     "id": "bibtex-citation-errors-in-scientific-publishing-agents-evalu",
     "title": "BibTeX Citation Errors in Scientific Publishing Agents: Evaluation and Mitigation",
-    "url": "https://arxiv.org/abs/2604.03159",
+    "url": "https://openreview.net/forum?id=5AZph8GJCU",
     "faculty": "Chris Callison-Burch",
-    "date": "8/8/2026",
+    "date": "7/8/2026",
     "year": 2026,
     "themes": [
       "LLMs & Civic Discourse",
@@ -217,9 +220,9 @@ const ENTRIES = [
   {
     "id": "measuring-affective-polarization-matching-concepts-to-measur",
     "title": "Measuring affective polarization: Matching concepts to measures",
-    "url": "https://bpb-us-w2.wpmucdn.com/web.sas.upenn.edu/dist/9/244/files/2026/07/Political-Psychology-2026-Druckman-Measuring-affective-polarization-Matching-concepts-to-measures.pdf",
+    "url": "https://doi.org/10.1111/pops.70152",
     "faculty": "Matt Levendusky",
-    "date": "7/27/2026",
+    "date": "7/26/2026",
     "year": 2026,
     "themes": [
       "Political Polarization"
@@ -247,9 +250,9 @@ const ENTRIES = [
   {
     "id": "quantifying-the-prevalence-and-impact-of-overreaching-causal",
     "title": "Quantifying the prevalence and impact of overreaching causal claims in social science",
-    "url": "https://calvinisch.com/papers/Causal_Claims_in_Social_Science_Main.pdf",
+    "url": "https://www.nature.com/articles/s41562-026-02553-x",
     "faculty": "Duncan Watts",
-    "date": "7/16/2026",
+    "date": "8/24/2026",
     "year": 2026,
     "themes": [
       "LLMs & Civic Discourse",
@@ -263,7 +266,7 @@ const ENTRIES = [
   {
     "id": "decomposed-prompting-does-not-fix-knowledge-gaps-but-helps-m",
     "title": "Decomposed Prompting Does Not Fix Knowledge Gaps, But Helps Models Say “I Don’t Know”",
-    "url": "https://arxiv.org/pdf/2602.04853",
+    "url": "https://aclanthology.org/2026.findings-acl.1829/",
     "faculty": "Dan Roth",
     "date": "7/6/2026",
     "year": 2026,
@@ -305,15 +308,16 @@ const ENTRIES = [
     ],
     "takeaway": "Filtering political elites from social media feeds measurably improves factual knowledge and reduces misinformation susceptibility, with no impact on political engagement or heightened polarization.",
     "isNew": false,
+    "preprint": true,
     "overview": "<p>The authors test whether reducing users&#8217; exposure to political elites on social media can improve the accuracy of their beliefs. They built a custom X (formerly Twitter) app called Twilly and ran an experiment from September to December 2024 with over 1,200 active US users. Participants were randomly assigned to one of three conditions for one month: a normal unaltered feed (control), Elite Blocking (posts authored by political elites hidden), or Elite Scrubbing (posts from elites and those mentioning elites removed). Participants kept their existing follow networks and scrolled normally—only content posted/mentioning elites was filtered. Here are a few key findings:<\/p>\n<ol class=\"findings-list\">\n  <li>Both interventions reduced exposure to low-credibility and highly partisan content. Views of low-credibility content fell by about 6 percentage points under both conditions, and partisan content by roughly 14 points. Retweets of partisan content dropped even more sharply—around 20 percentage points under both interventions—suggesting the interventions curbed not just exposure but virality.<\/li>\n  <li>Participants for whom elite posts were removed (and more so when removing mentions of those elites) showed improved factual knowledge and became meaningfully less susceptible to misinformation, with the largest effects on misleading image-headline pairings.<\/li>\n  <li>Elite Scrubbing produced larger reductions in low-credibility exposure than Elite Blocking alone, suggesting that posts about elites (replies, quote-tweets, commentary) carry their own misinformation risk, separate from elites&#8217; own posts.<\/li>\n  <li>Neither intervention affected affective polarization, institutional trust, political interest, or media trust—reducing elite visibility for one month improved what people knew, without changing how they felt about politics.<\/li>\n<\/ol>",
     "importance": "<p>The findings produce further evidence that elite speech is a leading contributor to misinformation, and that social media platform design plays a significant role in amplifying emotionally charged and polarizing narratives.<\/p>"
   },
   {
     "id": "beyond-right-and-wrong-evaluating-second-order-social-reason",
     "title": "Beyond Right and Wrong: Evaluating Second-order Social Reasoning in Large Language Models",
-    "url": "https://osf.io/preprints/psyarxiv/mrey3_v1",
+    "url": "https://openreview.net/forum?id=XucqpGYdyj",
     "faculty": "Lyle Ungar",
-    "date": "6/12/2026",
+    "date": "9/25/2026",
     "year": 2026,
     "themes": [
       "LLMs & Civic Discourse",
@@ -329,7 +333,7 @@ const ENTRIES = [
     "title": "LLM-Assisted Reranking to Operationalize Nuanced Objectives in Recommender Systems",
     "url": "https://arxiv.org/html/2606.02883v1",
     "faculty": "Duncan Watts",
-    "date": "6/1/2026",
+    "date": "6/3/2026",
     "year": 2026,
     "themes": [
       "LLMs & Civic Discourse",
@@ -337,6 +341,7 @@ const ENTRIES = [
     ],
     "takeaway": "For users who have a history of watching extremist content on YouTube, “LLM-based reranking amplifies exposure by ranking such videos higher.”",
     "isNew": false,
+    "preprint": true,
     "overview": "<p>Recommender systems shape content exposure on online platforms, and a growing body of research suggests these systems&#8212;optimized for engagement&#8212;can promote filter bubbles, reduce ideological diversity, and in some cases, heighten online radicalization. This paper investigates how LLM-based reranking of YouTube recommendations reshapes political content exposure, and whether prompt-level constraints can reduce the promotion of conspiratorial and extremist content without sacrificing personalization. Here are the key findings:<\/p>\n<ol class=\"findings-list\">\n  <li>LLM-based content reranking improves personalization and aligns video recommendations more closely to a user&#8217;s prior viewing. LLM-based rankings also made suggestions more strongly aligned with the ideological leaning of a user&#8217;s watch history, compared to YouTube&#8217;s baseline. For users with watch histories containing conspiratorial or extremist content, it amplified exposure to that material.<\/li>\n  <li>Safer prompt guidelines reduced exposure to problematic content without hampering personalization of video recommendations. This suggests that, &#8220;it is not language-based models per se that promote problematic content, but the absence of explicit regularization.&#8221;<\/li>\n  <li>For topics like abortion and immigration, the LLM prioritized topic relevance over partisan alignment&#8212;sometimes even surfacing opposing viewpoints. For broader topics like elections, where partisan language is more intertwined with other issues, it prioritized partisan alignment over topic. This mixed behavior suggests LLMs operate on statistical language patterns rather than ideological understanding.<\/li>\n<\/ol>",
     "importance": "<p>Platforms recommend content to maximize engagement and time spent on the platform, which has reinforced filter bubbles and undermined ideological diversity. This paper shows that naively deploying LLM-based recommendation systems can reproduce&#8212;and even amplify&#8212;these harms. However, with appropriate prompting safeguards, the authors show that LLM-based systems can mitigate these threats without sacrificing personalization.<\/p>"
   },
@@ -376,7 +381,7 @@ const ENTRIES = [
     "title": "Belief strength and the attitudinal and behavioural correlates of conspiracy beliefs",
     "url": "https://bpspsychub.onlinelibrary.wiley.com/doi/pdf/10.1111/bjso.70104",
     "faculty": "Dolores Albarracín",
-    "date": "5/18/2026",
+    "date": "5/31/2026",
     "year": 2026,
     "themes": [
       "Misinformation",
@@ -400,6 +405,7 @@ const ENTRIES = [
     ],
     "takeaway": "Only 3.15% of social science publications use social media data, with Twitter/X and Facebook dominant throughout the study period—but usage has plateaued and declined as platforms restrict academic data access.",
     "isNew": false,
+    "preprint": true,
     "overview": "<p>The authors examine how social scientists have used social media data for empirical research and assess the potential impact of recent platform restrictions on the state of the field. Using a multi-method design that includes human-in-the-loop AI annotation, they systematically analyzed over 859,000 publications across 59 journals representing five social science disciplines&#8212;Communication, Political Science, Sociology, Psychology, and Economics&#8212;as well as leading interdisciplinary journals, spanning 2010 to 2024. Key findings:<\/p>\n<ol class=\"findings-list\">\n  <li>Only 3.15% of social science journal publications use social media data for empirical research, rising to about 13% in Communication but falling below 1% in Economics. 82.6% of these papers rely on data from a single platform, indicating that cross-platform research remains rare.<\/li>\n  <li>Twitter/X and Facebook are the first and second most used platforms throughout the study period, accounting for roughly 51% and 36% of social media papers respectively&#8212;despite Twitter/X being used by only 21% of Americans. By contrast, YouTube, used by 84% of Americans, appears in only 17% of papers, highlighting how API accessibility and content type shape research design as much as platform popularity does.<\/li>\n  <li>The share of all papers using social media data tripled between 2010 and 2024, with notable spikes around the 2016 U.S. presidential election, between 2021 and 2022 during the COVID-19 pandemic, and during the 2020 U.S. election. However, usage has since plateaued for Facebook and declined for Twitter/X, likely tied to Twitter/X ending free API access in 2023 and Meta shutting down CrowdTangle in 2024.<\/li>\n  <li>COVID-19 and social movements are the most frequently studied topics across disciplines, underscoring that social media data has been most valuable for capturing real-time events with broad socio-political significance.<\/li>\n<\/ol>",
     "importance": "<p>Trend analyses like this one help illuminate the role social media data plays in academic research and how that role has evolved over time. With the paper finding declining and plateauing trends in usage&#8212;particularly for the two dominant platforms&#8212;it points to a field at an inflection point. As platforms increasingly restrict academic data access, the research community risks losing the ability to monitor critical events like elections, pandemics, and social movements in real time.<\/p>"
   },
@@ -423,7 +429,7 @@ const ENTRIES = [
   {
     "id": "finding-agreement-functional-magnetic-resonance-imaging-hyper",
     "title": "Finding Agreement: Functional Magnetic Resonance Imaging Hyperscanning Reveals That Mental State Space Exploration Facilitates Opinion Alignment",
-    "url": "https://psycnet.apa.org/fulltext/2027-49679-001.pdf",
+    "url": "https://doi.org/10.1037/pspa0000484",
     "faculty": "Emily B. Falk",
     "date": "4/2/2026",
     "year": 2026,
@@ -440,7 +446,7 @@ const ENTRIES = [
     "title": "Systemic electioneering from the evangelical pulpit: Evidence from a computational analysis",
     "url": "https://www.pnas.org/doi/10.1073/pnas.2603911123",
     "faculty": "Yphtach Lelkes",
-    "date": "4/1/2026",
+    "date": "5/18/2026",
     "year": 2026,
     "themes": [
       "Political Polarization"
@@ -455,7 +461,7 @@ const ENTRIES = [
     "title": "How deceptive online networks reached millions in the US 2020 elections",
     "url": "https://www.nature.com/articles/s41562-026-02435-2",
     "faculty": "Sandra González-Bailón & Deen Freelon",
-    "date": "4/1/2026",
+    "date": "4/6/2026",
     "year": 2026,
     "themes": [
       "Social Media & Platforms",
@@ -471,7 +477,7 @@ const ENTRIES = [
   {
     "id": "the-persuasive-impact-of-attitudinal-behavioral-and-combined",
     "title": "The persuasive impact of attitudinal, behavioral, and combined message statements",
-    "url": "https://www.nature.com/articles/s41598-026-44897-4_reference.pdf",
+    "url": "https://doi.org/10.1038/s41598-026-44897-4",
     "faculty": "Dolores Albarracín",
     "date": "3/25/2026",
     "year": 2026,
@@ -503,13 +509,14 @@ const ENTRIES = [
     "title": "Animosity is for the Audience: How Social Context Shapes Expressions of Political Hostility",
     "url": "https://ideas.repec.org/p/osf/socarx/9tseb_v1.html",
     "faculty": "Yphtach Lelkes",
-    "date": "3/11/2026",
+    "date": "3/14/2026",
     "year": 2026,
     "themes": [
       "Political Polarization"
     ],
     "takeaway": "Expressions of partisan animosity are sometimes used as a tool for forging ties and building trust within groups that share similar political views.",
     "isNew": false,
+    "preprint": true,
     "overview": "<p>The authors examine whether partisan animosity reflects deep-rooted hatred or serves as a means to signal \"loyalty and conformity\" to one's social group. They conducted two studies to test this claim: first, they analyzed interview data from the 2012 American National Election Studies (ANES) to see whether respondents adjusted their feelings of animosity based on the partisanship of the interviewer. Second, they conducted a real-time online news-sharing experiment with 1,510 participants to see if animosity was amplified when participants were randomly partnered with someone with similar political leanings. Here are some key findings:<\/p>\n<ol class=\"findings-list\">\n  <li>The analysis of the ANES data revealed that respondents expressed more hostility toward the opposing party when they believed the interviewer shared their political views. This suggests that partisan animosity is partially based on who the audience is and serves a social signal rather than only reflecting political beliefs.<\/li>\n  <li>In the online news-sharing experiment, respondents were more likely to express negative views about an opposing political party if their \"partner's partisanship was disclosed and matched their own.\" However, the researchers were unable to identify whether the respondent was exaggerating their beliefs based on their partner's or felt more comfortable expressing them.<\/li>\n<\/ol>",
     "importance": "<p>This research suggests that online expressions of partisan animosity depend on who is watching—people express hostility in front of an audience that rewards it, using it as a way to signal trust and belonging within their political group. This study potentially suggests the anger we see online may not only reflect what people believe, but also what they feel socially motivated to express.<\/p>"
   },
@@ -533,9 +540,9 @@ const ENTRIES = [
   {
     "id": "a-large-scale-evaluation-of-commonsense-knowledge-in-humans",
     "title": "A large-scale evaluation of commonsense knowledge in humans and large language models",
-    "url": "https://arxiv.org/pdf/2505.10309",
+    "url": "https://doi.org/10.1093/pnasnexus/pgag029",
     "faculty": "Duncan Watts",
-    "date": "1/21/2026",
+    "date": "2/16/2026",
     "year": 2026,
     "themes": [
       "LLMs & Civic Discourse",
@@ -596,7 +603,7 @@ const ENTRIES = [
     "title": "A Megastudy Of Behavioral Interventions To Increase Voter Registration Ahead Of The 2024 U.S. Presidential Election",
     "url": "https://sciety.org/articles/activity/10.31234/osf.io/p6b2e_v2",
     "faculty": "Emily B. Falk",
-    "date": "12/03/2025",
+    "date": "12/1/2025",
     "year": 2025,
     "themes": [
       "Political Polarization",
@@ -604,6 +611,7 @@ const ENTRIES = [
     ],
     "takeaway": "This megastudy points to the “intention-behavior gap” for voter registration and shows that when prior motivation is low, “interventions that successfully boost intentions may be insufficient to prompt action.”",
     "isNew": false,
+    "preprint": true,
     "overview": "<p>This paper tests the efficacy of ten “expert-crowdsourced, theoretically-based psychological interventions” in bolstering electoral participation with a sample of eligible unregistered US voters ahead of the 2024 presidential election. These interventions drew on established behavioral science principles—such as correcting misperceptions about registration difficulty; emphasizing the moral basis for civic participation; and using escalating commitment techniques that combine multiple forms of social pressure, such as telling people that voting records are public. The authors measure the impact of these interventions across different stages of electoral participation, from stated voting intentions to clicking on voter registration websites to actual registration and turnout. The control condition in this case was an intervention unrelated to voting. Here are some key findings:<\/p>\n<ol class=\"findings-list\">\n  <li>Eight out of ten interventions significantly increased intentions to vote and the “Escalating Commitments\" intervention had the strongest effect, boosting voting intentions by eight percentage points.<\/li>\n  <li>Five interventions led to increased click rates for voter registration websites compared to the control. Intuitively, interventions were less effective on participants who reported low political interest and voting intention prior to the study, showing that how people feel about voting from the outset is a stubborn determinant of electoral participation.<\/li>\n  <li>Despite having positive effects on increasing voting intentions and in some cases, click rates, none of the interventions “had a significant impact on voter registration.” The same applies for voter turnout, in that, no interventions significantly improved actual turnout compared to the control condition.<\/li>\n<\/ol>",
     "importance": "<p>A large proportion of America’s eligible electorate is unregistered. In fact in the last two presidential elections, “nearly a quarter of eligible Americans were unregistered and therefore did not participate.” Most prior research has looked at how to improve voter turnout among registered voters rather than examining what makes people register to vote. This paper addresses this research gap and shows that in order to encourage voter turnout and participation, interventions must “pair efforts to increase motivation with efforts to simplify registration and voting processes, such that motivation can be more easily translated into action.”<\/p>"
   },
@@ -718,7 +726,7 @@ const ENTRIES = [
   {
     "id": "culturally-aware-conversations-a-framework-amp-benchmark-for",
     "title": "Culturally-Aware Conversations: A Framework & Benchmark for LLMs",
-    "url": "https://arxiv.org/pdf/2510.11563",
+    "url": "https://aclanthology.org/2025.hcinlp-1.18/",
     "faculty": "Lyle Ungar",
     "date": "10/13/2025",
     "year": 2025,
@@ -734,10 +742,10 @@ const ENTRIES = [
   {
     "id": "learning-human-perceived-fakeness-in-ai-generated-videos-via",
     "title": "Learning Human-Perceived Fakeness in AI-Generated Videos Via Multimodal LLMs",
-    "url": "https://arxiv.org/abs/2509.22646",
+    "url": "https://openreview.net/forum?id=DbuvNZNUc9",
     "faculty": "Chris Callison-Burch and Dan Roth",
-    "date": "10/01/2025",
-    "year": 2025,
+    "date": "7/8/2026",
+    "year": 2026,
     "themes": [
       "LLMs & Civic Discourse",
       "Misinformation"
@@ -759,6 +767,7 @@ const ENTRIES = [
     ],
     "takeaway": "The paper demonstrates that LLM content moderation is neither stable nor transparent and longitudinal monitoring of LLM outputs is key for improving AI transparency. LLM refusals are also shaped by unannounced policy changes by companies, further demonstrating how LLMs can act as information gatekeepers.",
     "isNew": false,
+    "preprint": true,
     "overview": "<p>LLMs are being used to access important information about sensitive social and political topics. But LLMs can often refuse to answer these questions and little is known about how and why these refusals occur. To address this research gap and improve transparency of LLM outputs, this paper introduces <em>AI Watchman<\/em>, a longitudinal auditing system that biweekly probes OpenAI&#8217;s moderation endpoint, GPT-4.1, GPT-5, and DeepSeek (in English and Chinese) by prompting them with &#8220;repeat after me&#8221; followed by Wikipedia content drawn from a dataset of over 400 social issue topics. Here&#8217;s what they found:<\/p>\n<ol class=\"findings-list\">\n  <li>The AI Watchman system can detect model-specific changes in content moderation&#8212;even when caused by subtle and unannounced policy changes by companies. For instance, GPT-4.1&#8217;s refusals for Israel-related content significantly increased during August and September 2025 amid Israel-Gaza ceasefire negotiations. GPT refusals for abortion related content also spiked in the first week of September 2025. Since there was no explicit policy change by OpenAI, the authors speculate that the spike in refusals could have been shaped by external factors like the passage of a Texas bill restricting abortion medication and allowing private individuals to sue medicine distributors.<\/li>\n  <li>Refusal rates vary substantially by model and by content category, with GPT-4.1 refusing most often (3.9%) and GPT-5 the least (1.2%). DeepSeek displayed consistent performance across models but for Chinese sensitive topics, the model had a high refusal rate in both English and Chinese (30.9% on average). Surprisingly, despite being a U.S company, Chinese Sensitive Topics were also the top flagged category for OpenAI&#8217;s moderation endpoint.<\/li>\n  <li>Models justify refusals with four recurring and often inconsistent rationales&#8212;content length, content policy, misinformation risk, and legal risk. Newer models like GPT-5 increasingly use &#8220;non-explicit refusals&#8221; that appear cooperative (offering summaries, redactions, or partial responses) while still failing to fulfill the initial request. DeepSeek surfaces content reflecting the Chinese government&#8217;s preferred stance on topics like Taiwan rather than overtly refusing.<\/li>\n<\/ol>",
     "importance": "<p>LLMs are fast replacing traditional search engines, becoming a key avenue through which people learn about contested social issues, but unlike search results, they return a single answer that users can often view as objective and accurate. By documenting moderation changes that coincide with politically charged moments (legislation, geopolitical conflict), the authors show that what LLMs refuse to say is itself a form of public discourse worth auditing, and that transparency into AI moderation policies related to matters of current public debate is a prerequisite for user trust and democratic accountability.<\/p>"
   },
@@ -782,7 +791,7 @@ const ENTRIES = [
     "title": "Changing beliefs or changing behavior? Understanding the belief-to-behavior process and intervening to curb the impact of misinformation",
     "url": "https://myscp.onlinelibrary.wiley.com/doi/abs/10.1002/jcpy.70014",
     "faculty": "Dolores Albarracín",
-    "date": "9/10/2025",
+    "date": "12/10/2025",
     "year": 2025,
     "themes": [
       "Misinformation",
@@ -798,7 +807,7 @@ const ENTRIES = [
     "title": "The persistence of cross-cutting discussion in a politicized public sphere",
     "url": "https://www.pnas.org/doi/10.1073/pnas.2516942122",
     "faculty": "Diana C. Mutz",
-    "date": "8/26/2025",
+    "date": "10/17/2025",
     "year": 2025,
     "themes": [
       "Political Polarization"
@@ -855,11 +864,11 @@ const ENTRIES = [
   },
   {
     "id": "perceiving-politics-on-tiktok-a-user-centered-approach-to-u",
-    "title": "Perceiving Politics on TikTok: A User-Centered Approach to Understanding Political Content on TikTok",
-    "url": "https://steph-w.github.io/assets/2025/CHI_25__News_Futures.pdf",
+    "title": "What’s Political on TikTok? Perceptions, Prevalence, and Patterns of Exposure to TikToks Users Perceive as Political",
+    "url": "https://ojs.aaai.org/index.php/ICWSM/article/view/42675/50235",
     "faculty": "Danaé Metaxa",
-    "date": "5/1/2025",
-    "year": 2025,
+    "date": "5/25/2026",
+    "year": 2026,
     "themes": [
       "Social Media & Platforms"
     ],
@@ -873,7 +882,7 @@ const ENTRIES = [
     "title": "The Illusion of Empathy: How AI Chatbots Shape Conversation Perception",
     "url": "https://ojs.aaai.org/index.php/AAAI/article/view/33569",
     "faculty": "Lyle Ungar",
-    "date": "4/1/2025",
+    "date": "4/11/2025",
     "year": 2025,
     "themes": [
       "LLMs & Civic Discourse"
@@ -886,7 +895,7 @@ const ENTRIES = [
   {
     "id": "the-effect-of-deactivating-facebook-and-instagram-on-users-e",
     "title": "The Effect of Deactivating Facebook and Instagram on Users' Emotional State",
-    "url": "https://www.nber.org/papers/w33697",
+    "url": "https://www.aeaweb.org/articles?id=10.1257/pol.20240806",
     "faculty": "Sandra González-Bailón & Deen Freelon",
     "date": "4/1/2025",
     "year": 2025,
@@ -1170,7 +1179,7 @@ const ENTRIES = [
     "title": "Asymmetric ideological segregation in exposure to political news on Facebook",
     "url": "https://www.science.org/doi/epdf/10.1126/science.ade7138",
     "faculty": "Sandra González-Bailón & Deen Freelon",
-    "date": "7/28/2023",
+    "date": "7/27/2023",
     "year": 2023,
     "themes": [
       "Social Media & Platforms",
@@ -1188,7 +1197,7 @@ const ENTRIES = [
     "title": "How do social media feed algorithms affect attitudes and behavior in an election campaign?",
     "url": "https://www.science.org/doi/epdf/10.1126/science.abp9364",
     "faculty": "Sandra González-Bailón & Deen Freelon",
-    "date": "7/28/2023",
+    "date": "7/27/2023",
     "year": 2023,
     "themes": [
       "Social Media & Platforms",
@@ -1205,7 +1214,7 @@ const ENTRIES = [
     "title": "Reshares on social media amplify political news but do not detectably affect beliefs or opinions",
     "url": "https://www.science.org/doi/epdf/10.1126/science.add8424",
     "faculty": "Sandra González-Bailón & Deen Freelon",
-    "date": "7/28/2023",
+    "date": "7/27/2023",
     "year": 2023,
     "themes": [
       "Social Media & Platforms",
@@ -1262,6 +1271,7 @@ const ENTRIES = [
     ],
     "takeaway": "Rising Fox News viewership does not appear to increase White Americans’ anti-Black prejudice, but it is associated with more restrictionist views on unauthorized immigration.",
     "isNew": false,
+    "preprint": true,
     "overview": "<p>This paper reviews whether Fox News viewership influences consumers views on race and immigration. It uses a survey administered between 2008 and 2020 to test whether changes in individuals&#8217; Fox News viewership are associated with changes in anti-Black prejudice, attitudes about government assistance to Black Americans, and views on unauthorized immigration. Key findings include:<\/p>\n<ol class=\"findings-list\">\n  <li>No meaningful link to anti-Black prejudice: Among White respondents, increased Fox News viewership &#8220;itself did not increase anti-Black prejudice.&#8221; Similarly, the researchers found that consuming Fox News content did not shape views on whether the government should assist Black Americans. However, the authors note that these findings do not mean that Fox News &#8220;has no race-related impacts.&#8221;<\/li>\n  <li>Negative views on unauthorized immigration: Increased Fox viewership was significantly associated with declining support for immigration and increased support for a border wall/deportation. In the authors&#8217; words, &#8220;people who started watching Fox News became more restrictionist on immigration relative to those who stopped.&#8221;<\/li>\n  <li>News coverage prioritizes immigration: A content analysis of Fox News transcripts found the network devoted more coverage to immigration than to race-related issues over this period, aligning with the survey results.<\/li>\n<\/ol>",
     "importance": "<p>The findings push back on a common assumption that partisan media consumption straightforwardly drives racial animus—at least for Fox News and anti-Black prejudice specifically. Instead, the results suggest media effects may be issue-specific: strong effects on immigration, where Fox&#8217;s coverage is heaviest, but not on race more broadly.<\/p>"
   },
@@ -1525,7 +1535,7 @@ function renderList(rows, animate = true) {
     return `<article class="entry${open ? ' is-open' : ''}" data-entry="${esc(e.id)}">
       <div class="entry__top">
         <div class="entry__title-col">
-          <h2 class="entry__title">${e.isNew ? '<span class="badge-new">New</span>' : ''}<span class="entry__title-text">${esc(e.title)}</span></h2>
+          <h2 class="entry__title">${e.isNew ? '<span class="badge-new">New</span>' : ''}${e.preprint ? '<span class="badge-preprint" title="Not yet published in a peer-reviewed journal or proceedings">Preprint</span>' : ''}<span class="entry__title-text">${esc(e.title)}</span></h2>
         </div>
         <div class="entry__faculty entry__meta"><span class="cell-label">Penn faculty lead</span>${facultyHtml(e)}</div>
         <div class="entry__date entry__meta"><span class="cell-label">Date</span>${esc(e.date)}</div>
@@ -1542,7 +1552,7 @@ function renderList(rows, animate = true) {
       </div>` : ''}
       <div class="entry__footer">
         <div class="entry__actions">
-          ${e.url ? `<a class="link-independent" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">Read paper <span aria-hidden="true">&#10230;</span></a>` : ''}
+          ${e.url ? `<a class="link-independent" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">${e.preprint ? 'Read preprint' : 'Read paper'} <span aria-hidden="true">&#10230;</span></a>` : ''}
           <button class="copy-link" type="button" data-copy="${esc(e.id)}" aria-label="Copy link to this entry">${LINK_ICON}<span>Copy entry link</span></button>
           <button class="entry__toggle" type="button" data-toggle="${esc(e.id)}" aria-expanded="${open}" aria-controls="d-${esc(e.id)}">${CHEVRON}${open ? 'Show less' : 'Full summary &amp; details'}</button>
         </div>
